@@ -1,0 +1,42 @@
+
+.container{
+    border-radius: 35px;
+    width: 400px;
+    height: 400px;
+    background-color: black;
+    margin: 80px auto;
+    color: white;
+
+ 
+}
+h1{
+    color: white;
+    padding-top: 100px;
+    display: flex;
+    justify-content: center;
+   align-items: center;
+}
+
+.input{
+    height: 80px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+#todo-input{
+    height: 40px;
+    border-radius: 10px;
+    background-color: #cfdbd2;
+    color: rgb(120, 171, 207);
+
+}
+#todo-input:hover{
+    background-color:rgb(7, 6, 6);
+}
+#add-task-btn{
+    height: 40px;
+    background-color:rgb(117, 221, 117);
+    border-radius: 50px;
+    box-shadow: 0px 5px 5px gray;
+}
